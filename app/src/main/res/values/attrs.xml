@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="glassTintColor" format="color" />
+    <attr name="blobColor1" format="color" />
+    <attr name="blobColor2" format="color" />
+    <attr name="blobColor3" format="color" />
+    <attr name="blobColor4" format="color" />
+    <attr name="glassFillColor" format="color" />
+    <attr name="glassFillStrongColor" format="color" />
+    <attr name="glassStrokeColor" format="color" />
+    <attr name="glassSheenColor" format="color" />
+    <attr name="glassDialogColor" format="color" />
+    <attr name="liquidEnabled" format="boolean" />
+</resources>

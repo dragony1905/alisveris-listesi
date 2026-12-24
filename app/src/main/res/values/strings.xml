@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="my_lists">My lists</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="more">More</string>
+    <string name="share">Share list</string>
+    <string name="save">Save</string>
+    <string name="create">Create</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="rename">Rename</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="reorder">Reorder lists</string>
+    <string name="reorder_hint">Long-press a list and drag it. Tap any list when you\'re done.</string>
+    <string name="reorder_hint_short">Long-press and drag to move</string>
+
+    <string name="new_list">New list</string>
+    <string name="list_name_hint">List name</string>
+    <string name="default_list_market">Groceries</string>
+    <string name="copy_name">%1$s (copy)</string>
+    <string name="color_n">Color %1$d</string>
+    <string name="tpl_market">Groceries</string>
+    <string name="tpl_bazaar">Market</string>
+    <string name="tpl_weekly">Weekly shop</string>
+    <string name="tpl_pharmacy">Pharmacy</string>
+    <string name="tpl_stationery">Stationery</string>
+    <string name="tpl_party">Party</string>
+    <string name="delete_list">Delete list</string>
+    <string name="list_deleted">%1$s deleted</string>
+
+    <string name="lists_empty_title">No lists yet</string>
+    <string name="lists_empty_body">Tap + to create your first list.</string>
+    <string name="summary_all_done">Everything is bought</string>
+    <plurals name="summary_left">
+        <item quantity="one">%d item left across your lists</item>
+        <item quantity="other">%d items left across your lists</item>
+    </plurals>
+    <plurals name="items_left">
+        <item quantity="one">%d item left</item>
+        <item quantity="other">%d items left</item>
+    </plurals>
+    <string name="list_empty_sub">No items yet</string>
+    <string name="list_done_sub">Everything is bought</string>
+    <string name="progress_n">%1$d of %2$d bought</string>
+
+    <string name="add_hint">Add an item, e.g. 2 kg tomatoes</string>
+    <string name="add_item">Add item</string>
+    <string name="pick_category">Aisle</string>
+    <string name="empty_title">The list is empty</string>
+    <string name="empty_body">Type below, like \"2 kg tomatoes\" or \"milk x2\". Tap an item to tick it, long-press to edit.</string>
+    <string name="all_done_toast">All done, everything is in the basket</string>
+    <string name="bought_n">In the basket · %1$d</string>
+    <string name="clear_short">Clear</string>
+    <string name="clear_bought">Remove bought items</string>
+    <string name="uncheck_all">Untick everything</string>
+    <string name="toast_cleared">Bought items removed</string>
+    <string name="toast_deleted">%1$s deleted</string>
+    <string name="toast_exists">%1$s is already on the list</string>
+    <string name="toast_updated">%1$s updated</string>
+    <string name="toast_restored">%1$s is back on the list</string>
+    <string name="cd_add_suggestion">Add %1$s</string>
+    <string name="cd_item_checked">%1$s, bought</string>
+    <string name="cd_item_unchecked">%1$s, not bought</string>
+    <string name="forget_suggestion">Remove from suggestions</string>
+
+    <string name="edit_item">Edit item</string>
+    <string name="field_name">Item</string>
+    <string name="field_qty">Quantity</string>
+    <string name="field_qty_hint">e.g. 2 kg, 3 packs</string>
+    <string name="field_category">Aisle</string>
+    <string name="field_note">Note</string>
+    <string name="field_note_hint">e.g. brand, size, ripe ones</string>
+    <string name="error_name">Type a name</string>
+
+    <string name="share_remaining">Only items still to buy</string>
+    <string name="share_all">The whole list</string>
+    <string name="share_empty">Nothing left to buy.</string>
+    <string name="share_footer">Sent with Shopping List</string>
+    <string name="import_text">Add from text</string>
+    <string name="import_hint">Paste or type a list, one item per line</string>
+    <string name="import_help">A list someone sent you works too. Quantities and aisles are picked up automatically.</string>
+    <string name="import_button">Add to list</string>
+    <string name="import_none">No items found in the text</string>
+    <plurals name="imported_n">
+        <item quantity="one">%d item added</item>
+        <item quantity="other">%d items added</item>
+    </plurals>
+
+    <string name="cat_produce">Fruit &amp; Veg</string>
+    <string name="cat_bakery">Bakery</string>
+    <string name="cat_dairy">Dairy &amp; Breakfast</string>
+    <string name="cat_meat">Meat &amp; Fish</string>
+    <string name="cat_staples">Pantry</string>
+    <string name="cat_snacks">Snacks</string>
+    <string name="cat_drinks">Drinks</string>
+    <string name="cat_frozen">Frozen</string>
+    <string name="cat_cleaning">Cleaning</string>
+    <string name="cat_care">Personal care</string>
+    <string name="cat_baby">Baby</string>
+    <string name="cat_pet">Pets</string>
+    <string name="cat_other">Other</string>
+
+    <string name="set_appearance">Appearance</string>
+    <string name="set_theme">Theme</string>
+    <string name="set_color_theme">Color</string>
+    <string name="set_language">Language</string>
+    <string name="set_list">Lists</string>
+    <string name="set_data">Data</string>
+    <string name="lang_system">System</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_black">Pure black</string>
+    <string name="theme_white">Pure white</string>
+    <string name="color_fresh">Fresh green</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_ocean">Ocean</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_rose">Rose</string>
+    <string name="color_sunset">Sunset</string>
+    <string name="opt_group">Group by aisle</string>
+    <string name="opt_group_sub">Fruit &amp; veg together, dairy together</string>
+    <string name="opt_bottom">Move bought items down</string>
+    <string name="opt_bottom_sub">Ticked items go to \"In the basket\"</string>
+    <string name="opt_auto_cat">Guess the aisle</string>
+    <string name="opt_auto_cat_sub">Picks the aisle from the item name</string>
+    <string name="opt_suggest">Frequent items</string>
+    <string name="opt_suggest_sub">One-tap suggestions above the add bar</string>
+    <string name="opt_screen">Keep screen on</string>
+    <string name="opt_screen_sub">While a list is open in the shop</string>
+    <string name="clear_frequent">Clear frequent items</string>
+    <string name="clear_frequent_q">Clear the suggestions? Your lists stay as they are.</string>
+    <string name="frequent_cleared">Suggestions cleared</string>
+    <string name="privacy_note">Everything stays on this phone. The app asks for no permissions and doesn\'t use the internet.</string>
+    <string name="about_text">Shopping List %1$s · Inter font, SIL OFL</string>
+</resources>
